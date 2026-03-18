@@ -1,0 +1,17 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1200" fill="#171412"/>
+  <rect x="112" y="110" width="976" height="980" rx="48" fill="#211B18"/>
+  <circle cx="960" cy="246" r="172" fill="#C98D52" fill-opacity="0.18"/>
+  <circle cx="248" cy="274" r="158" fill="#4C6A58" fill-opacity="0.16"/>
+  <rect x="198" y="260" width="804" height="482" rx="34" fill="#2B241F"/>
+  <rect x="198" y="742" width="804" height="224" rx="28" fill="#A96023" fill-opacity="0.30"/>
+  <rect x="262" y="336" width="116" height="292" rx="24" fill="#E3D0BD"/>
+  <rect x="428" y="296" width="116" height="332" rx="24" fill="#E3D0BD"/>
+  <rect x="594" y="336" width="116" height="292" rx="24" fill="#E3D0BD"/>
+  <rect x="760" y="296" width="116" height="332" rx="24" fill="#E3D0BD"/>
+  <rect x="286" y="676" width="68" height="78" rx="18" fill="#F0E5D8"/>
+  <rect x="452" y="676" width="68" height="78" rx="18" fill="#F0E5D8"/>
+  <rect x="618" y="676" width="68" height="78" rx="18" fill="#F0E5D8"/>
+  <rect x="784" y="676" width="68" height="78" rx="18" fill="#F0E5D8"/>
+  <text x="234" y="1010" fill="#F4EFE7" font-family="Georgia, serif" font-size="70">Beer Wall</text>
+</svg>

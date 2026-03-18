@@ -1,0 +1,15 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1200" fill="#EEE4D7"/>
+  <rect x="112" y="112" width="976" height="976" rx="48" fill="#FBF6EF"/>
+  <circle cx="910" cy="310" r="168" fill="#C98D52" fill-opacity="0.18"/>
+  <circle cx="298" cy="930" r="180" fill="#4C6A58" fill-opacity="0.18"/>
+  <circle cx="602" cy="628" r="284" fill="#E9DDD0"/>
+  <circle cx="602" cy="628" r="238" fill="#FBF6EF" stroke="#D1B49A" stroke-width="20"/>
+  <rect x="368" y="470" width="468" height="76" rx="38" fill="#B46E39"/>
+  <rect x="398" y="566" width="408" height="38" rx="19" fill="#8DB070"/>
+  <rect x="430" y="624" width="344" height="22" rx="11" fill="#C75238"/>
+  <rect x="412" y="674" width="380" height="18" rx="9" fill="#F2D374"/>
+  <circle cx="290" cy="392" r="74" fill="#DFA66B"/>
+  <rect x="246" y="316" width="88" height="124" rx="32" fill="#F9F1E6"/>
+  <text x="248" y="1022" fill="#2F241C" font-family="Georgia, serif" font-size="70">Weekend Table</text>
+</svg>

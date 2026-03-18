@@ -1,0 +1,14 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1200" fill="#F1E8DB"/>
+  <circle cx="998" cy="194" r="156" fill="#C98D52" fill-opacity="0.20"/>
+  <circle cx="184" cy="1048" r="164" fill="#4C6A58" fill-opacity="0.20"/>
+  <rect x="118" y="138" width="964" height="924" rx="48" fill="#FBF7F1"/>
+  <ellipse cx="604" cy="660" rx="346" ry="194" fill="#E9DDD0"/>
+  <path d="M322 562C322 500.144 372.144 450 434 450H772C833.856 450 884 500.144 884 562V592H322V562Z" fill="#B46E39"/>
+  <path d="M298 642H908C908 714.902 848.902 774 776 774H430C357.098 774 298 714.902 298 642Z" fill="#9A592B"/>
+  <rect x="344" y="596" width="512" height="36" rx="18" fill="#8DB070"/>
+  <rect x="362" y="630" width="476" height="24" rx="12" fill="#C75238"/>
+  <rect x="372" y="662" width="456" height="18" rx="9" fill="#F0D77A"/>
+  <rect x="344" y="688" width="512" height="24" rx="12" fill="#F5EADA"/>
+  <text x="348" y="900" fill="#2F241C" font-family="Georgia, serif" font-size="74">Signature Stack</text>
+</svg>
